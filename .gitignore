@@ -1,0 +1,20 @@
+credentials.json
+.env
+__pycache__/
+.venv/
+
+# Local credentials and configuration
+credentials*.json
+service-account*.json
+*.pem
+*.key
+.env.*
+!.env.example
+# Python environments and generated files
+venv/
+env/
+*.py[cod]
+.pytest_cache/
+# Local editor and operating system files
+.DS_Store
+.vscode/

@@ -1,0 +1,5 @@
+Flask
+gspread
+google-auth
+num2words
+python-dotenv
